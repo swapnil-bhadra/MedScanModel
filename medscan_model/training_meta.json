@@ -1,0 +1,11 @@
+{
+  "base_model": "microsoft/BioGPT-Large",
+  "method": "LoRA",
+  "dataset": "PubMedQA",
+  "train_size": 900,
+  "val_size": 100,
+  "epochs": 3,
+  "max_length": 256,
+  "lora_r": 16,
+  "lora_alpha": 32
+}
