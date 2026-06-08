@@ -1,2 +1,2 @@
 # MedScanModel
-A model for scanning your medical reports
+a model for scanning your medical reports
